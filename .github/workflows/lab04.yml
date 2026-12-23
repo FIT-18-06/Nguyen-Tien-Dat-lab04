@@ -1,5 +1,5 @@
 
-name: LAB03 - Classification CI
+name: LAB04 - Classification CI
 
 on:
   push:
@@ -21,7 +21,7 @@ jobs:
 
     defaults:
       run:
-        working-directory: LAB03/LAB03
+        working-directory: LAB04/LAB04
 
     env:
       PYTHONPATH: ${{ github.workspace }}/LAB03/LAB03
